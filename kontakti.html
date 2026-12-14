@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакти | MachTech</title>
+  <link rel="stylesheet" href="style.css"></head>
+<body id="top">
+
+<header>
+    <img src="images/logo.svg" alt="Лого">
+    <span>MachTech</span>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Начало</a></li>
+        <li><a href="za-nas.html">За нас</a></li>
+        <li><a href="produkti.html">Продукти</a></li>
+        <li><a href="kategorii.html">Категории</a></li>
+        <li><a href="specifikacii.html">Технически спецификации</a></li>
+        <li><a href="kontakti.html" class="active">Контакти</a></li>
+    </ul>
+</nav>
+
+<div class="main">
+    <h1>Контакти</h1>
+
+    <div class="row">
+        <div class="col">
+            <h2>Информация</h2>
+            <p>Телефон: +359 32 000 000</p>
+            <p>Имейл: info@machtech.bg</p>
+            <p>Адрес: гр. Пловдив, Индустриална зона</p>
+
+            <table>
+                <caption>Работно време</caption>
+                <tr>
+                    <th>Ден</th>
+                    <th>Часове</th>
+                </tr>
+                <tr><td>Понеделник - Петък</td><td>8:30 - 17:30</td></tr>
+                <tr><td>Събота</td><td>9:00 - 13:00</td></tr>
+                <tr><td>Неделя</td><td>почивен ден</td></tr>
+            </table>
+        </div>
+
+        <div class="col">
+            <h2>Изпратете запитване</h2>
+            <form method="post">
+                <fieldset>
+                    <legend>Вашите данни</legend>
+                    <label>Име:</label>
+                    <input type="text" name="name">
+                    <label>Имейл:</label>
+                    <input type="email" name="email">
+                    <label>Тема:</label>
+                    <select name="topic">
+                        <option>Наличност на продукт</option>
+                        <option>Цена и оферта</option>
+                        <option>Техническа консултация</option>
+                    </select>
+                    <label>Съобщение:</label>
+                    <input type="text" name="message"/>
+                </fieldset>
+                <p>
+                    <input type="reset" value="Изчисти">
+                    <input type="submit" value="Изпрати">
+                </p>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p><a href="#top">Към началото на страницата</a></p>
+    <p>&copy; 2026 MachTech&reg; - резервни части за индустриални машини | Учебен проект</p>
+</footer>
+
+</body>
+</html>
